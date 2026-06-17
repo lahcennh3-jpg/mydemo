@@ -143,9 +143,9 @@ boto3==1.39.11 \
     # via
     #   aiobotocore
     #   cohere
-boto3-stubs==1.39.11 \
-    --hash=sha256:35f923e15ce01dc43afe1d522d3cb3bda32e9a243d964b8f95a88e6690d24b95 \
-    --hash=sha256:dc8835cb1e256f3096031e5e845564364d0b28d5cb4ffeffe54ecaf7db266ae8
+boto3-stubs==1.43.26 \
+    --hash=sha256:4bcc052b1bfc9b667eb5bdb09c60e2cd2542a674937e61cbb19c3ca56127be80 \
+    --hash=sha256:f42f4ea4bb7493db45ab75e45d533a257cf96e2bca7e421c965140e04d79672a
 botocore==1.39.11 \
     --hash=sha256:1545352931a8a186f3e977b1e1a4542d7d434796e274c3c62efd0210b5ea76dc \
     --hash=sha256:953b12909d6799350e346ab038e55b6efe622c616f80aef74d7a6683ffdd972c
